@@ -1,1 +1,1 @@
-# travel-intelligence-research-linkedin-group
+# Travel Intelligence & Research LinkedIn Group
